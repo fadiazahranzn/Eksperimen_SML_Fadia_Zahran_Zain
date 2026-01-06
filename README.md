@@ -73,6 +73,30 @@ Script `automate_fadia_zahran_zain.py` melakukan tahapan berikut:
 
 ---
 
+## 🧪 Notebook Eksperimen
+
+File Eksperimen_Fadia_Zahran_Zain_MSML.ipynb berisi:
+- Eksplorasi dataset
+- Validasi preprocessing
+- Analisis awal sebelum tahap pemodelan machine learning
+- Notebook ini digunakan sebagai pendukung eksperimen dan dokumentasi proses.
+
+---
+
+## 🎯 Tujuan Pembelajaran
+
+- Memahami alur kerja preprocessing dalam sistem machine learning
+- Menerapkan otomatisasi pipeline data
+- Menyiapkan dataset yang siap digunakan untuk tahap modelling
+- Menerapkan praktik dasar MLOps pada level eksperimen
+
+---
+
+## 👤 Author
+
+Fadia Zahran Zain
+Eksperimen Sistem Machine Learning
+
 ## ▶️ Cara Menjalankan Otomatisasi
 
 Pastikan struktur folder sudah sesuai, lalu jalankan perintah berikut:
@@ -85,28 +109,3 @@ X_train.csv
 y_train.csv
 dan menampilkan pesan: Otomatisasi Berhasil!
 
----
-
-🧪 Notebook Eksperimen
-
-File Eksperimen_Fadia_Zahran_Zain_MSML.ipynb berisi:
-- Eksplorasi dataset
-- Validasi preprocessing
-- Analisis awal sebelum tahap pemodelan machine learning
-- Notebook ini digunakan sebagai pendukung eksperimen dan dokumentasi proses.
-
----
-
-🎯 Tujuan Pembelajaran
-
-- Memahami alur kerja preprocessing dalam sistem machine learning
-- Menerapkan otomatisasi pipeline data
-- Menyiapkan dataset yang siap digunakan untuk tahap modelling
-- Menerapkan praktik dasar MLOps pada level eksperimen
-
----
-
-👤 Author
-
-Fadia Zahran Zain
-Eksperimen Sistem Machine Learning
